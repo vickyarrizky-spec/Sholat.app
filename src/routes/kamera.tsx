@@ -4,9 +4,9 @@ import { CameraPractice } from "@/components/CameraPractice";
 
 export const Route = createFileRoute("/kamera")({
   head: () => ({ meta: [
-    { title: "Kamera Pintar Praktik Sholat — SHOLAT 3D" },
+    { title: "Kamera Pintar Praktik Sholat — SHOLARIA" },
     { name: "description", content: "Praktik gerakan sholat dengan kamera langsung dan deteksi titik tubuh lokal tanpa merekam video." },
-    { property: "og:title", content: "Kamera Pintar Praktik Sholat — SHOLAT 3D" },
+    { property: "og:title", content: "Kamera Pintar Praktik Sholat — SHOLARIA" },
     { property: "og:description", content: "Latihan gerakan sholat melalui kamera HP atau laptop dengan privasi terjaga." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },

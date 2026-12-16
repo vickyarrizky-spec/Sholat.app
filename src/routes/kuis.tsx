@@ -12,7 +12,7 @@ export const Route = createFileRoute("/kuis")({
         content:
           "Kuis kelas interaktif mode proyektor PAI Kelas II Fase A untuk siswa maju bergantian di depan kelas.",
       },
-      { property: "og:title", content: "Arena Cerdas Sahabat Sholat — SHOLAT 3D" },
+      { property: "og:title", content: "Arena Cerdas Sahabat Sholat — SHOLARIA" },
       {
         property: "og:description",
         content: "Kuis interaktif pembelajaran PAI Kelas II Fase A untuk laptop dan proyektor kelas.",

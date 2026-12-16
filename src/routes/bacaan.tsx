@@ -6,7 +6,7 @@ import { BACAAN } from "@/lib/salat-data";
 export const Route = createFileRoute("/bacaan")({
   head: () => ({
     meta: [
-      { title: "Belajar Bacaan Sholat — SHOLAT 3D" },
+      { title: "Belajar Bacaan Sholat — SHOLARIA" },
       { name: "description", content: "Bacaan sholat lengkap dengan tulisan Arab, latin, arti, dan audio." },
       { property: "og:title", content: "Belajar Bacaan Sholat" },
       { property: "og:description", content: "Tulisan Arab, latin, arti, dan audio bacaan sholat." },

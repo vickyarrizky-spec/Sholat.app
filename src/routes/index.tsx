@@ -5,9 +5,9 @@ import hero from "@/assets/hero.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "SHOLAT 3D — Petualangan Belajar Sholat" },
-      { name: "description", content: "Media pembelajaran gerakan dan bacaan sholat fardu dengan karakter 3D untuk siswa SD." },
-      { property: "og:title", content: "SHOLAT 3D — Petualangan Belajar Sholat" },
+      { title: "SHOLARIA — Sholat Interaktif & Ceria" },
+      { name: "description", content: "Media pembelajaran gerakan dan bacaan sholat fardu interaktif dan ceria untuk siswa SD." },
+      { property: "og:title", content: "SHOLARIA — Sholat Interaktif & Ceria" },
       { property: "og:description", content: "Belajar gerakan & bacaan sholat dengan karakter 3D, audio, dan kuis." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -33,13 +33,49 @@ function Index() {
     <main className="mx-auto max-w-5xl px-3.5 py-4 pb-10 sm:px-4 sm:py-6">
       <header className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-primary font-display text-xl font-bold text-primary-foreground btn-chunky sm:h-14 sm:w-14 sm:text-2xl">
-            3D
+          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-emerald-600 via-primary to-teal-700 text-white btn-chunky sm:h-14 sm:w-14">
+            <svg
+              viewBox="0 0 48 48"
+              className="h-8 w-8 sm:h-9 sm:w-9"
+              fill="none"
+              aria-hidden="true"
+            >
+              {/* Crescent moon & star */}
+              <path
+                d="M27.8 7.5a5.6 5.6 0 1 0 4.9 8.3 4.4 4.4 0 1 1-4.9-8.3Z"
+                fill="#FDE68A"
+              />
+              <circle cx="32.2" cy="9.6" r="1.3" fill="#FEF3C7" />
+              {/* Mosque dome & mihrab arch */}
+              <path
+                d="M12 31.5V24c0-5.4 5.2-9.2 12-12.6C30.8 14.8 36 18.6 36 24v7.5"
+                stroke="#FFFFFF"
+                strokeWidth="2.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M19.5 31.5v-5.2c0-2.6 2-4.6 4.5-4.6s4.5 2 4.5 4.6v5.2"
+                fill="#FDE68A"
+                fillOpacity="0.28"
+                stroke="#FDE68A"
+                strokeWidth="2.2"
+                strokeLinejoin="round"
+              />
+              {/* Cheerful open-book / prayer mat base */}
+              <path
+                d="M9.5 34.5c4.8-1.4 9.6-1.4 14.5.8 4.9-2.2 9.7-2.2 14.5-.8v3.2c-4.8-1.2-9.6-1-14.5 1-4.9-2-9.7-2.2-14.5-1v-3.2Z"
+                fill="#FFFFFF"
+                stroke="#FDE68A"
+                strokeWidth="1.6"
+                strokeLinejoin="round"
+              />
+            </svg>
           </div>
           <div>
-            <h1 className="text-2xl font-bold leading-none text-primary sm:text-4xl">SHOLAT 3D</h1>
+            <h1 className="text-2xl font-bold leading-none tracking-tight text-primary sm:text-4xl">SHOLARIA</h1>
             <p className="mt-0.5 text-xs font-semibold text-muted-foreground sm:text-sm">
-              Petualangan Belajar Sholat
+              Sholat Interaktif &amp; Ceria
             </p>
           </div>
         </div>

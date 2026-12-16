@@ -395,7 +395,7 @@ export function RealmGame() {
             </Link>
           </Button>
           <div className="min-w-0">
-            <p className="text-xs font-bold text-primary">SHOLAT 3D · KELAS II FASE A</p>
+            <p className="text-xs font-bold text-primary">SHOLARIA · KELAS II FASE A</p>
             <h1 className="text-xl font-semibold sm:text-2xl">Negeri Petualangan Sahabat Sholat</h1>
           </div>
         </div>

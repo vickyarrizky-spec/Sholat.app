@@ -10,7 +10,7 @@ export const Route = createFileRoute("/praktik")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Praktik Sholat Subuh 3D — SHOLAT 3D" },
+      { title: "Praktik Sholat Subuh 3D — SHOLARIA" },
       { name: "description", content: "Ikuti praktik sholat Subuh dua rakaat bersama karakter 3D." },
       { property: "og:title", content: "Praktik Sholat 3D" },
       { property: "og:description", content: "Praktik sholat Subuh 2 rakaat bersama karakter 3D." },

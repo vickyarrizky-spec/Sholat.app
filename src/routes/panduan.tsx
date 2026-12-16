@@ -4,9 +4,9 @@ import { AppShell } from "@/components/AppShell";
 export const Route = createFileRoute("/panduan")({
   head: () => ({
     meta: [
-      { title: "Panduan Penggunaan — SHOLAT 3D" },
-      { name: "description", content: "Cara menggunakan aplikasi SHOLAT 3D untuk siswa, guru, dan orang tua." },
-      { property: "og:title", content: "Panduan Penggunaan SHOLAT 3D" },
+      { title: "Panduan Penggunaan — SHOLARIA" },
+      { name: "description", content: "Cara menggunakan aplikasi SHOLARIA untuk siswa, guru, dan orang tua." },
+      { property: "og:title", content: "Panduan Penggunaan SHOLARIA" },
       { property: "og:description", content: "Langkah mudah memakai aplikasi belajar sholat." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

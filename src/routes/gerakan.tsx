@@ -11,7 +11,7 @@ export const Route = createFileRoute("/gerakan")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Belajar Gerakan Sholat 3D — SHOLAT 3D" },
+      { title: "Belajar Gerakan Sholat 3D — SHOLARIA" },
       { name: "description", content: "Amati karakter 3D memperagakan setiap gerakan sholat dari berbagai sudut." },
       { property: "og:title", content: "Belajar Gerakan Sholat 3D" },
       { property: "og:description", content: "Karakter 3D memperagakan gerakan sholat fardu." },

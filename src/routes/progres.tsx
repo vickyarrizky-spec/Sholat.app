@@ -16,7 +16,7 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/progres")({
   head: () => ({
     meta: [
-      { title: "Progres Belajarku — SHOLAT 3D" },
+      { title: "Progres Belajarku — SHOLARIA" },
       { name: "description", content: "Lihat kemajuan belajar sholat, rekap Negeri Petualangan Sahabat Sholat, dan lencana yang sudah didapat." },
       { property: "og:title", content: "Progres Belajarku" },
       { property: "og:description", content: "Kemajuan belajar dan lencana penghargaan." },
