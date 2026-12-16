@@ -1,0 +1,140 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-arabic: "Amiri", serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-success: var(--success);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --shadow-soft: var(--shadow-soft-v);
+  --shadow-pop: var(--shadow-pop-v);
+}
+
+:root {
+  --radius: 1rem;
+  --background: oklch(0.975 0.018 90);
+  --foreground: oklch(0.3 0.05 160);
+  --card: oklch(0.995 0.005 90);
+  --card-foreground: oklch(0.3 0.05 160);
+  --popover: oklch(0.995 0.005 90);
+  --popover-foreground: oklch(0.3 0.05 160);
+  --primary: oklch(0.55 0.1 158);
+  --primary-foreground: oklch(0.99 0.01 90);
+  --secondary: oklch(0.92 0.045 150);
+  --secondary-foreground: oklch(0.32 0.07 160);
+  --muted: oklch(0.94 0.02 90);
+  --muted-foreground: oklch(0.5 0.04 160);
+  --accent: oklch(0.93 0.06 85);
+  --accent-foreground: oklch(0.4 0.08 70);
+  --gold: oklch(0.78 0.13 80);
+  --gold-foreground: oklch(0.3 0.06 70);
+  --success: oklch(0.62 0.15 150);
+  --destructive: oklch(0.6 0.2 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.88 0.03 110);
+  --input: oklch(0.88 0.03 110);
+  --ring: oklch(0.55 0.1 158);
+  --shadow-soft-v: 0 8px 24px -12px color-mix(in oklab, var(--primary) 35%, transparent);
+  --shadow-pop-v: 0 6px 0 0 color-mix(in oklab, var(--primary) 70%, black);
+  --game-sky: #b8e4ed;
+  --game-grass: #80b969;
+  --game-path: #ede3bf;
+  --game-teal: #319987;
+  --game-coral: #da817b;
+  --game-gold: #efc552;
+  --game-white: #fff9ee;
+  --game-dark: #314d46;
+  --game-water: #77cdd5;
+  --game-stone: #d5dce1;
+  --game-skin: #dba17b;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html {
+    overflow-x: clip;
+  }
+  body {
+    overflow-x: clip;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    background-image: radial-gradient(color-mix(in oklab, var(--gold) 18%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  h1, h2, h3 { font-family: var(--font-display); }
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@utility arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  line-height: 2.1;
+}
+
+@utility btn-chunky {
+  box-shadow: var(--shadow-pop-v);
+  transition: transform 0.12s, box-shadow 0.12s;
+  &:active { transform: translateY(4px); box-shadow: 0 2px 0 0 color-mix(in oklab, var(--primary) 70%, black); }
+}
+
+@keyframes pop-in { from { opacity: 0; transform: translateY(8px) scale(0.98); } to { opacity: 1; transform: none; } }
+@utility animate-pop { animation: pop-in 0.35s ease-out both; }
+
+.adventure-world { height: min(72dvh, 760px); min-height: 440px; position: relative; overflow: hidden; background: var(--game-sky); }
+.adventure-world canvas { touch-action: none; }
+.adventure-hud { position: absolute; inset: 16px 16px auto; pointer-events: none; }
+.adventure-hud > * { pointer-events: auto; }
+.adventure-pad { display: grid; grid-template: repeat(3, 52px) / repeat(3, 52px); gap: 3px; }
+.adventure-pad button { min-height: 52px; min-width: 52px; border: 1px solid var(--border); border-radius: 16px; background: var(--card); color: var(--primary); display: grid; place-items: center; touch-action: none; box-shadow: var(--shadow-soft-v); }
+.adventure-pad button:active { background: var(--secondary); }
+@media (max-width: 640px) {
+  .adventure-world { height: 76dvh; min-height: 500px; }
+  .adventure-hud { inset: 12px 12px auto; }
+}
+@media (prefers-reduced-motion: reduce) { .animate-pop { animation: none; } }
+.realm-world { height: min(78dvh, 860px); min-height: 540px; }
+.realm-location { width: fit-content; max-width: 75%; border: 1px solid var(--border); border-radius: 8px; background: var(--card); padding: 12px 16px; box-shadow: var(--shadow-soft-v); }
+.realm-joystick { width: 124px; height: 124px; padding: 0; border-radius: 50%; touch-action: none; user-select: none; background: color-mix(in oklab, var(--card) 85%, transparent); border: 3px solid var(--border); }
+.realm-stick { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--primary); color: var(--primary-foreground); box-shadow: var(--shadow-soft-v); pointer-events: none; }
+.realm-map { display: grid; gap: 10px; }
+.realm-map button:nth-child(even) { margin-left: 22px; }
+.realm-pause { border-radius: 8px; white-space: nowrap; }
+.realm-transition { animation: realm-enter .65s ease both; }
+@keyframes realm-enter { 0% { opacity: 1; } 60% { opacity: 1; } 100% { opacity: 0; } }
+@media (max-width: 640px) { .realm-header h1 { font-size: 17px; line-height: 1.2; } .realm-header > div:first-child { flex: 1; } .realm-header > div:last-child { margin-left: 52px; } .realm-world { height: min(74dvh, 680px); min-height: 460px; } .realm-location { max-width: 100%; padding: 8px 12px; } .realm-joystick { width: 108px; height: 108px; } .realm-actions button { min-width: 52px; } }
+@media (prefers-reduced-motion: reduce) { .realm-transition { animation: none; } }

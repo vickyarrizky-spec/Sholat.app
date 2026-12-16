@@ -1,0 +1,2 @@
+- adventure-reward.ogg: Kenney Starter Kit 3D Platformer, CC0 sounds; https://github.com/KenneyNL/Starter-Kit-3D-Platformer
+- Background melody: original synthesized pentatonic-style instrumental fallback, no external recording.

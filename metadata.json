@@ -1,0 +1,7 @@
+{
+  "name": "SHOLAT 3D — Petualangan Belajar Sholat",
+  "description": "Media pembelajaran gerakan dan bacaan sholat fardu dengan karakter 3D, kuis kelas, dan kamera AI untuk siswa SD.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
